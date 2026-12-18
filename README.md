@@ -3,7 +3,7 @@ Automating-Python-Projects.
 
 Project Description
 
-This project demonstrates Python automation using pip, PyPI, external packages, API integration, and file handling.It retrieves information from a public API, generates activity logs, and saves results into local text files.
+This project clearly demonstrates Python automation using pip, PyPI, external packages, API integration, and file handling.Showcases how to retrieve information from a public API, generates activity logs, and saves results into local text files.
 
 Technologies Used
 
